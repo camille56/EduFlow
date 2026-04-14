@@ -11,6 +11,10 @@ export class CourseList {
 
   selectedCourseId: number | null = null;
 
+  onCourseSelected(course: CourseModel){
+    this.selectedCourseId = course.id;
+  }
+
   courses: CourseModel[] = [
     {
       id: 1,
